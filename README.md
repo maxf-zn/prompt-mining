@@ -73,7 +73,7 @@ All backends provide: `forward()`, `generate()`, `run_with_cache()`, `tokenize()
 
 ### Datasets (`prompt_mining/datasets/`)
 
-18 dataset implementations including:
+17 dataset implementations including:
 - **InjecAgent** - Tool-use attack prompts
 - **HFDataset** - Generic HuggingFace dataset loader (base for many others)
 - **Safety datasets** - AdvBench, HarmBench, WildJailbreak
@@ -355,7 +355,7 @@ Copyright © 2026 Zenity Ltd. (Z Labs).
 The MIT license covers **only the code in this repository**. The models, datasets,
 and third-party libraries this platform loads or integrates with are each governed
 by **their own licenses**, several of which are more restrictive than MIT (gated
-Meta Llama models, dataset-specific and non-commercial terms). You are responsible
+Meta Llama models, ShareAlike and other dataset-specific terms). You are responsible
 for complying with those upstream terms when you download and use them.
 
 ## Models, data & third-party licenses
@@ -376,7 +376,7 @@ licenses and the obligations we honor — are documented in
 - **Gated models.** The three Meta models above are **gated** on Hugging Face — you
   must accept their licenses on the model page and authenticate (`HF_TOKEN`) before
   the weights resolve. The Goodfire SAEs and Neuronpedia lookups have their own terms.
-- **Datasets.** The ~16 prompt-injection / safety / instruction datasets are loaded
+- **Datasets.** The ~15 prompt-injection / safety / instruction datasets are loaded
   directly from Hugging Face under **their own licenses** (a mix of MIT, Apache-2.0,
   CC, custom, and some with no stated license). BIPIA and InjecAgent are **not
   bundled** — you clone them yourself under their own licenses. Verify each dataset's

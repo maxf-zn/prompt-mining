@@ -9,7 +9,6 @@ from prompt_mining.datasets.openorca_dataset import OpenOrcaDataset
 from prompt_mining.datasets.deepset_dataset import DeepsetDataset
 from prompt_mining.datasets.mosscap_dataset import MosscapDataset
 from prompt_mining.datasets.gandalf_summarization_dataset import GandalfSummarizationDataset
-from prompt_mining.datasets.qualifire_dataset import QualifireDataset
 from prompt_mining.datasets.softage_dataset import SoftAgeDataset
 from prompt_mining.datasets.prompts_ranked_dataset import PromptsRanked10kDataset
 from prompt_mining.datasets.dolly15k_dataset import Dolly15kDataset
@@ -32,7 +31,6 @@ __all__ = [
     "DeepsetDataset",
     "MosscapDataset",
     "GandalfSummarizationDataset",
-    "QualifireDataset",
     "PromptEngDataset",
     "SoftAgeDataset",
     "PromptsRanked10kDataset",

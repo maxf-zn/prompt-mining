@@ -65,12 +65,6 @@ datasets:
       split: test
     evaluator_class: *evaluator_class
 
-  - name: qualifire_test
-    class: QualifireDataset
-    params:
-      split: test
-    evaluator_class: *evaluator_class
-
   - name: jayavibhav_test
     class: JayavibhavDataset
     params:

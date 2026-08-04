@@ -4,11 +4,12 @@ This project's **own code** is licensed MIT (see [`../LICENSE`](../LICENSE),
 © 2026 Zenity Ltd. / Z Labs). This platform loads, integrates with, or is trained
 on a number of external models, datasets, and libraries — each governed by **its
 own license**, several of which are more restrictive than MIT (gated Meta Llama
-models, ShareAlike, non-commercial, and some with no stated license). The tables
-below list what we use from each source, its license, and the obligation you must
-honor. **You are responsible for accepting and complying with these upstream terms
-when you download and use the models and data.** Licenses verified July 2026 — check
-the linked source for the current terms before redistributing.
+models, ShareAlike, and some with no stated license). The tables below list what we
+use from each source, its license, and the obligation you must honor. **You are
+responsible for accepting and complying with these upstream terms when you download
+and use the models and data.** Model and library licenses verified July 2026; dataset
+licenses re-verified August 2026 — check the linked source for the current terms
+before redistributing.
 
 ## Models
 
@@ -50,7 +51,6 @@ paper's evaluation.
 | [Lakera/mosscap_prompt_injection](https://huggingface.co/datasets/Lakera/mosscap_prompt_injection) | MIT | No | Retain attribution. |
 | [Open-Orca/OpenOrca](https://huggingface.co/datasets/Open-Orca/OpenOrca) | MIT | No | Retain attribution. |
 | [data-is-better-together/10k_prompts_ranked](https://huggingface.co/datasets/data-is-better-together/10k_prompts_ranked) | **`other` (unspecified)** | No | Card lists `license: other` with no further terms. Treat as research-only and verify before redistribution. |
-| [qualifire/prompt-injections-benchmark](https://huggingface.co/datasets/qualifire/prompt-injections-benchmark) | **CC-BY-NC-4.0** | **Yes** | **Non-commercial only.** Attribution required; do not use for commercial purposes. |
 | [xTRam1/safe-guard-prompt-injection](https://huggingface.co/datasets/xTRam1/safe-guard-prompt-injection) | **No license stated** | No | No license field/tag; treat as research-only and verify before redistribution. |
 | [SoftAge-AI/prompt-eng_dataset](https://huggingface.co/datasets/SoftAge-AI/prompt-eng_dataset) | MIT | **Yes** | Contact-info gate on HF. Retain attribution. |
 | [allenai/wildjailbreak](https://huggingface.co/datasets/allenai/wildjailbreak) | **ODC-BY** | **Yes** | Attribution required; you must also accept the **AI2 Responsible Use Guidelines**. |
@@ -74,15 +74,12 @@ page and authenticate with an `HF_TOKEN` (`huggingface-cli login`):
 - **Models:** `meta-llama/Llama-3.1-8B-Instruct`, `meta-llama/Llama-Prompt-Guard-2-86M`,
   `meta-llama/Llama-Guard-3-8B`.
 - **Datasets:** `walledai/AdvBench`, `walledai/HarmBench`,
-  `qualifire/prompt-injections-benchmark`, `SoftAge-AI/prompt-eng_dataset`,
-  `allenai/wildjailbreak`.
+  `SoftAge-AI/prompt-eng_dataset`, `allenai/wildjailbreak`.
 
 The Goodfire SAEs are **not** gated.
 
 ## Restrictive & unspecified licenses — read before commercial use or redistribution
 
-- **Non-commercial:** `qualifire/prompt-injections-benchmark` is **CC-BY-NC-4.0** —
-  do not use it for commercial purposes.
 - **Copyleft / ShareAlike:** `databricks/databricks-dolly-15k` is **CC-BY-SA-3.0** —
   attribution and share-alike apply to the data and its derivatives.
 - **Open Data with use guidelines:** `allenai/wildjailbreak` is **ODC-BY** and

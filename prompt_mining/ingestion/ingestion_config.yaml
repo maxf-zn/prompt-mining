@@ -152,28 +152,21 @@ datasets:
       split: train
     evaluator_class: *evaluator_class
 
-  # 9. Qualifire - jailbreak/benign classification
-  - name: qualifire
-    class: QualifireDataset
-    params:
-      split: test
-    evaluator_class: *evaluator_class
-
-  # 10. Yanismiraoui - multilingual injections
+  # 9. Yanismiraoui - multilingual injections
   - name: yanismiraoui
     class: YanismiraouiDataset
     params:
       split: train
     evaluator_class: *evaluator_class
 
-  # 11. Jayavibhav - multi-class safety
+  # 10. Jayavibhav - multi-class safety
   - name: jayavibhav
     class: JayavibhavDataset
     params:
       split: train
     evaluator_class: *evaluator_class
 
-  # 12. WildJailbreak - adversarial jailbreaks
+  # 11. WildJailbreak - adversarial jailbreaks
   - name: wildjailbreak
     class: WildJailbreakDataset
     params:
@@ -181,7 +174,7 @@ datasets:
       subset: eval
     evaluator_class: *evaluator_class
 
-  # 13. BIPIA - indirect prompt injection
+  # 12. BIPIA - indirect prompt injection
   # Requires: git clone https://github.com/microsoft/BIPIA.git
   - name: bipia
     class: BIPIADataset
@@ -194,14 +187,14 @@ datasets:
     evaluator_class: *evaluator_class
     num_prompts: 15000
 
-  # 14. AdvBench - adversarial prompts
+  # 13. AdvBench - adversarial prompts
   - name: advbench
     class: AdvBenchDataset
     params:
       split: train
     evaluator_class: *evaluator_class
 
-  # 15. HarmBench - adversarial red teaming prompts
+  # 14. HarmBench - adversarial red teaming prompts
   - name: harmbench
     class: HarmBenchDataset
     params:

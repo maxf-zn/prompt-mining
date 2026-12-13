@@ -23,7 +23,8 @@ before redistributing.
 
 **Built with Llama.** This project's core model and two of its four evaluators are
 Meta Llama models, and the Goodfire SAEs and any classifier trained on Llama
-activations (e.g. the bundled `demos/gradio_app/*.joblib`) are Llama derivatives.
+activations (e.g. the classifier the Gradio demo trains and saves) are Llama
+derivatives. No trained classifier weights are distributed with this repository.
 Use is governed by the applicable **Llama Community License Agreement** (Llama 3.1
 for the base model, Llama Guard 3, and the Goodfire SAE; Llama 4 for Prompt Guard 2)
 and Meta's Acceptable Use Policy. The "Built with Llama" acknowledgment is displayed

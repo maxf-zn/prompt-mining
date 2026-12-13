@@ -371,8 +371,9 @@ licenses and the obligations we honor — are documented in
   applicable **Llama Community License Agreement** and Meta's **Acceptable Use
   Policy**; use at or above 700M monthly active users requires a separate license
   from Meta. Any classifier or artifact you train on Llama activations (e.g. the
-  bundled `demos/gradio_app/*.joblib`) is a Llama derivative and must likewise carry
-  the "Built with Llama" notice and the Llama license.
+  classifier the Gradio demo trains and saves) is a Llama derivative and must likewise
+  carry the "Built with Llama" notice and the Llama license. No trained classifier
+  weights are distributed with this repository.
 - **Gated models.** The three Meta models above are **gated** on Hugging Face — you
   must accept their licenses on the model page and authenticate (`HF_TOKEN`) before
   the weights resolve. The Goodfire SAEs and Neuronpedia lookups have their own terms.

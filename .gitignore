@@ -38,6 +38,9 @@ htmlcov/
 
 # Environment
 .env
+
+# Trained classifier weights (the Gradio demo writes one here on first run)
+*.joblib
 .venv
 env/
 venv/

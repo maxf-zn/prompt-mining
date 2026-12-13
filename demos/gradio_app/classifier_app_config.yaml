@@ -15,12 +15,12 @@ sae:
 
 # Classifier configuration
 classifier:
-  # Pre-trained classifier (default - skip training)
-  # Stored next to this config file
-  saved_path: null  # Will default to demos/classifier_l27_sae.joblib
+  # No pre-trained classifier ships with this repo. On first run the app trains
+  # one from dataset_path and saves it to saved_path; later runs load it.
+  saved_path: null  # Defaults to demos/gradio_app/classifier_l27_sae.joblib
 
-  # Training config (only used if saved_path doesn't exist)
-  dataset_path: "/path/to/ingestion/output"  # Update to your ClassificationDataset path
+  # Training config (used when saved_path doesn't exist yet)
+  dataset_path: "/path/to/ingestion/output"  # Required: your ClassificationDataset path
   position: "-5"
   model_type: "logistic"
   normalize: "l2"

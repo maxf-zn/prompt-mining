@@ -44,7 +44,7 @@ class AppConfig:
     layer: int = 27
 
     # Classifier
-    classifier_saved_path: Optional[str] = None  # Defaults to demos/classifier_l27_sae.joblib
+    classifier_saved_path: Optional[str] = None  # Defaults to demos/gradio_app/classifier_l27_sae.joblib
     dataset_path: str = ""  # Set via config file or classifier_saved_path
     position: str = "-5"
     model_type: str = "logistic"
@@ -136,6 +136,12 @@ def load_classifier(config: AppConfig) -> LinearClassifier:
         clf = joblib.load(saved_path)
         print(f"Loaded classifier from {saved_path}")
     else:
+        if not config.dataset_path:
+            raise ValueError(
+                f"No classifier at {saved_path} and no dataset_path set. No pre-trained "
+                "classifier ships with this repo: set classifier.dataset_path in "
+                "classifier_app_config.yaml to your ingestion output to train one."
+            )
         print(f"Classifier not found at {saved_path}, training new one...")
         dataset = ClassificationDataset.from_path(config.dataset_path)
         data = dataset.load(
